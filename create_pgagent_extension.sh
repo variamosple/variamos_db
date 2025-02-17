@@ -1,0 +1,1 @@
+PGPASSWORD="$POSTGRES_PASSWORD" psql -U "$POSTGRES_USER" -d postgres -c "CREATE EXTENSION pgagent"
